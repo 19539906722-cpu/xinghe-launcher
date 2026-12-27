@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#050814">
+  <meta name="version" content="1.6.0">
+  <title>星河启动器 · Minecraft Java 版启动器（正在内测）</title>
+  <meta name="description" content="星河启动器是一款为 Minecraft: Java Edition 打造的桌面启动器，支持多版本、Fabric、Modrinth 模组与资源包、整合包、正版与离线身份、联机与云存档。当前正在内测，提供 Windows 与 macOS 安装包。">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="星河启动器首页">
+        <img src="assets/logo.png" alt="" width="38" height="38">
+        <span class="brand-copy">
+          <strong>星河启动器</strong>
+          <small>XINGHE LAUNCHER</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#features">功能</a>
+        <a href="#screens">界面</a>
+        <a href="#download">下载</a>
+        <a href="#help">帮助</a>
+      </nav>
+      <a class="btn btn-secondary btn-small header-download" href="#download">获取安装包</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span> 正在内测 · v1.6.0</span>
+          <h1 id="hero-title">把整个 Minecraft，<br>收进一颗<span class="gradient-text">星</span>。</h1>
+          <p class="hero-sub">星河启动器是一款为 Minecraft: Java Edition 打造的桌面启动器。多版本、Fabric、Modrinth 模组与资源包、整合包、正版与离线身份、联机与云存档，都收在同一个轻盈的玻璃窗口里。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/19539906722-cpu/xinghe-launcher/releases/download/v1.6.0/XingheLauncher-1.6.0-Windows-x64-Setup.exe" download="星河启动器-1.6.0-Windows-x64-Setup.exe">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.4 10.4 4.3v7.1H3V5.4Zm8.6-1.3L21 2.5v8.9h-9.4V4.1ZM3 12.6h7.4v7.1L3 18.6v-6Zm8.6 0H21v8.9l-9.4-1.6v-7.3Z"/></svg>
+              Windows 安装包 <span class="btn-meta">x64</span>
+            </a>
+            <a class="btn btn-mac" href="https://github.com/19539906722-cpu/xinghe-launcher/releases/download/v1.6.0/XingheLauncher-1.6.0-macOS-arm64.dmg" download="星河启动器-1.6.0-macOS-arm64.dmg">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="2"/><path d="M2.5 18.5h19"/></svg>
+              macOS 安装包 <span class="btn-meta">Apple Silicon</span>
+            </a>
+          </div>
+          <p class="hero-note">v1.6.0 · Windows 10/11 x64 · macOS 13+（Apple Silicon）</p>
+          <ul class="hero-chips" aria-label="主要特性">
+            <li>Microsoft 正版登录</li>
+            <li>离线模式</li>
+            <li>Fabric</li>
+            <li>Modrinth</li>
+            <li>云存档与联机</li>
+          </ul>
+          <p class="platform-hint" id="platform-hint" hidden></p>
+        </div>
+
+        <div class="hero-visual" aria-label="星河启动器界面预览">
+          <div class="app-shot">
+            <img src="assets/screens/home.png" width="1280" height="840" alt="星河启动器首页：游戏实例、启动按钮、启动准备与运行日志" fetchpriority="high">
+          </div>
+          <div class="float-badge float-theme" aria-hidden="true">
+            <span class="icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 16 9 5 9-5"/></svg>
+            </span>
+            8 套主题 · 10 套皮肤
+          </div>
+          <div class="float-badge float-pack" aria-hidden="true">
+            <span class="icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v10h14V9"/><path d="M10 13h4"/></svg>
+            </span>
+            模组 · 资源包 · 整合包
+          </div>
+          <p class="shot-caption">界面演示 · 实际内容取决于你的账号与已安装版本</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="notice-band" aria-label="内测说明">
+      <div class="container">
+        <div class="notice-card">
+          <span class="notice-icon" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.2"/></svg>
+          </span>
+          <p><strong>正在内测：</strong>本页面是内测版安装包的分发入口。当前版本尚未上架任何应用商店，也没有搭建公共账号服务器；联机、好友与云存档需要连接你自己的账号服务，Microsoft 正版绑定需要填写你自己的 Azure Client ID。安装包不包含 Minecraft 游戏本体。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">功能</span>
+          <h2 id="features-title">你要的启动器，<br>不只是启动。</h2>
+          <p>从安装游戏到管理模组，从皮肤到联机，星河启动器尽量把常用的事做轻、做顺。</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 16 9 5 9-5"/></svg>
+            </span>
+            <h3>全版本与 Fabric</h3>
+            <p>从正式版、快照到远古版本。Fabric 加载器自动安装，模组版本使用独立游戏目录，模组、存档和设置互不干扰。</p>
+            <span class="feature-tag">VERSIONS · FABRIC</span>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8.5 12 3 3 8.5v7L12 21l9-5.5v-7Z"/><path d="m3.3 8.7 8.7 5 8.7-5"/><path d="M12 21v-7.3"/></svg>
+            </span>
+            <h3>Modrinth 模组</h3>
+            <p>按游戏版本与加载器筛选模组，自动选择兼容版本并处理必需依赖；也可以粘贴 Modrinth 链接直接安装。</p>
+            <span class="feature-tag">MODRINTH</span>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18h1.5a2.2 2.2 0 0 0 1.7-3.6 2.2 2.2 0 0 1 1.7-3.6H19a2 2 0 0 0 2-2.2A9 9 0 0 0 12 3Z"/><circle cx="7.7" cy="10" r=".8" fill="currentColor" stroke="none"/><circle cx="10.6" cy="7.2" r=".8" fill="currentColor" stroke="none"/><circle cx="14.8" cy="7.3" r=".8" fill="currentColor" stroke="none"/><circle cx="17.2" cy="10.4" r=".8" fill="currentColor" stroke="none"/></svg>
+            </span>
+            <h3>资源包</h3>
+            <p>把本地 <code>.zip</code> 导入当前版本，或粘贴 Modrinth 资源包链接；自动选择兼容版本，校验文件后安装并可在页面中移除。</p>
+            <span class="feature-tag">RESOURCE PACKS</span>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v10h14V9"/><path d="M10 13h4"/></svg>
+            </span>
+            <h3>整合包导入</h3>
+            <p>导入 Modrinth 的 Fabric <code>.mrpack</code>，安装加载器、校验文件并写入覆写，把整个整合包放进独立实例。</p>
+            <span class="feature-tag">MRPACK · FABRIC</span>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 20 6v6c0 4.7-3.2 7.9-8 9.5C7.2 19.9 4 16.7 4 12V6l8-3Z"/><path d="m8.5 12 2.4 2.4 4.7-4.8"/></svg>
+            </span>
+            <h3>正版与离线身份</h3>
+            <p>支持 Microsoft 正版登录和离线模式，可切换多个启动器账号；内置 10 套皮肤，离线模式也能通过本地皮肤服务生效。</p>
+            <span class="feature-tag">ACCOUNTS · SKINS</span>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8.5" r="3.4"/><path d="M2.8 20.2c.6-3.5 3.1-5.6 6.2-5.6s5.6 2.1 6.2 5.6"/><path d="M16 5.4a3.2 3.2 0 0 1 0 6.2"/><path d="M17.5 14.9c2.1.6 3.6 2.4 4 5.1"/></svg>
+            </span>
+            <h3>联机与云存档</h3>
+            <p>好友码、联机房间、一键开服、按账号隔离的云存档，以及游戏异常退出后的崩溃分析。在线功能需要连接同一台账号服务。</p>
+            <span class="feature-tag">FRIENDS · CLOUD</span>
+          </article>
+        </div>
+
+        <p class="feature-extra">另外还有：8 套背景主题、可展开导航、自动 Java 运行时、崩溃日志分析、皮肤库与多账号切换。</p>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="screens" aria-labelledby="screens-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">界面</span>
+          <h2 id="screens-title">轻盈的玻璃窗口，<br>装下整个工作台。</h2>
+          <p>从版本、模组、资源包到联机与存档，在同一个界面里完成。</p>
+        </div>
+        <p class="gallery-note">界面截图来自内测版本，展示数据为演示用。</p>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item wide">
+            <img src="assets/screens/versions.png" width="1280" height="840" loading="lazy" alt="版本管理页面，已安装版本与 Fabric 安装器">
+            <figcaption><strong>版本管理</strong><span>原版、Fabric 与独立目录</span></figcaption>
+          </figure>
+          <figure class="gallery-item narrow">
+            <img src="assets/screens/resourcepacks.png" width="1280" height="840" loading="lazy" alt="资源包页面，本地导入、Modrinth 链接安装与已安装列表">
+            <figcaption><strong>资源包</strong><span>本地 .zip 与链接安装</span></figcaption>
+          </figure>
+          <figure class="gallery-item narrow">
+            <img src="assets/screens/mods.png" width="1280" height="840" loading="lazy" alt="模组页面，已安装模组与 Modrinth 模组列表">
+            <figcaption><strong>Modrinth 模组</strong><span>兼容筛选与依赖安装</span></figcaption>
+          </figure>
+          <figure class="gallery-item wide">
+            <img src="assets/screens/social.png" width="1280" height="840" loading="lazy" alt="联机页面，好友列表、服务器运行状态与联机房间">
+            <figcaption><strong>联机与一键开服</strong><span>好友、房间与 UPnP</span></figcaption>
+          </figure>
+          <figure class="gallery-item half">
+            <img src="assets/screens/saves.png" width="1280" height="840" loading="lazy" alt="云存档页面，本机世界与云端存档">
+            <figcaption><strong>云存档</strong><span>按账号隔离的存档同步</span></figcaption>
+          </figure>
+          <figure class="gallery-item half">
+            <img src="assets/screens/settings.png" width="1280" height="840" loading="lazy" alt="设置页面，背景主题、强调色、游戏目录与 Microsoft 登录">
+            <figcaption><strong>外观与设置</strong><span>8 套主题与强调色</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section download-section" id="download" aria-labelledby="download-title">
+      <div class="container">
+        <div class="download-head">
+          <div class="section-head">
+            <span class="kicker">下载</span>
+            <h2 id="download-title">下载星河启动器</h2>
+            <p>安装包就在本页内。选择你的系统，下载后按提示安装；当前版本为 v1.6.0，正在内测。</p>
+          </div>
+          <span class="version-pill"><i aria-hidden="true"></i> v1.6.0 · 正在内测</span>
+        </div>
+
+        <div class="download-grid">
+          <article class="download-card windows" data-os="windows">
+            <span class="device-tag">当前设备</span>
+            <div class="download-platform">
+              <span class="platform-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.4 10.4 4.3v7.1H3V5.4Zm8.6-1.3L21 2.5v8.9h-9.4V4.1ZM3 12.6h7.4v7.1L3 18.6v-6Zm8.6 0H21v8.9l-9.4-1.6v-7.3Z"/></svg>
+              </span>
+              <div>
+                <h3>Windows 安装包</h3>
+                <p>Windows 10 / 11 · 64 位</p>
+              </div>
+            </div>
+            <p class="download-copy">NSIS 安装包，支持自选安装目录、桌面快捷方式和开始菜单快捷方式。</p>
+            <div class="download-action">
+              <a class="btn btn-primary" href="https://github.com/19539906722-cpu/xinghe-launcher/releases/download/v1.6.0/XingheLauncher-1.6.0-Windows-x64-Setup.exe" download="星河启动器-1.6.0-Windows-x64-Setup.exe">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 21h16"/></svg>
+                下载 Windows 安装包
+              </a>
+              <small>安装包未签名，首次运行可能触发 SmartScreen 警告。</small>
+            </div>
+            <dl class="download-specs">
+              <div><dt>文件</dt><dd>XingheLauncher-1.6.0-Windows-x64-Setup.exe</dd></div>
+              <div><dt>大小</dt><dd id="windows-size">约 120 MB</dd></div>
+              <div><dt>版本</dt><dd>1.6.0 · 内测</dd></div>
+            </dl>
+            <details class="hash-details">
+              <summary>查看 SHA-256</summary>
+              <div class="hash-line">
+                <code id="windows-hash">f149f71b07c2b11b45c1feafa16563b8dbd48c8910bce436f601116001f26831</code>
+                <button type="button" class="copy-btn" data-copy-target="windows-hash">复制</button>
+              </div>
+            </details>
+          </article>
+
+          <article class="download-card mac" data-os="mac">
+            <span class="device-tag">当前设备</span>
+            <div class="download-platform">
+              <span class="platform-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="11" rx="2"/><path d="M2.5 18.5h19"/></svg>
+              </span>
+              <div>
+                <h3>macOS 安装包</h3>
+                <p>macOS 13 及以上 · Apple Silicon</p>
+              </div>
+            </div>
+            <p class="download-copy">DMG 安装镜像，打开后把「星河启动器」拖到 Applications 即可。</p>
+            <div class="download-action">
+              <a class="btn btn-mac" href="https://github.com/19539906722-cpu/xinghe-launcher/releases/download/v1.6.0/XingheLauncher-1.6.0-macOS-arm64.dmg" download="星河启动器-1.6.0-macOS-arm64.dmg">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 21h16"/></svg>
+                下载 macOS 安装包
+              </a>
+              <small>ad-hoc 签名、未公证，首次打开可能需要右键 → 打开。也可以使用 <a class="download-link" href="https://github.com/19539906722-cpu/xinghe-launcher/releases/download/v1.6.0/XingheLauncher-1.6.0-macOS-arm64.zip" download="星河启动器-1.6.0-macOS-arm64.zip">ZIP 备用包</a>。</small>
+            </div>
+            <dl class="download-specs">
+              <div><dt>文件</dt><dd>XingheLauncher-1.6.0-macOS-arm64.dmg</dd></div>
+              <div><dt>大小</dt><dd id="mac-size">约 123 MB</dd></div>
+              <div><dt>版本</dt><dd>1.6.0 · 内测 · arm64</dd></div>
+            </dl>
+            <details class="hash-details">
+              <summary>查看 SHA-256</summary>
+              <div class="hash-line">
+                <code id="mac-hash">fc4bdd4f3a45fd7c12955ffd0be935158885d3d19390df00522c4de76030b190</code>
+                <button type="button" class="copy-btn" data-copy-target="mac-hash">复制</button>
+              </div>
+            </details>
+          </article>
+        </div>
+
+        <div class="release-notes">
+          <strong>v1.6.0 更新</strong>
+          <ul>
+            <li>新增资源包页面：本地 .zip 导入、Modrinth 资源包链接安装与列表管理。</li>
+            <li>Apple Silicon 上旧版本缺少 Java 8 时自动回退到官方 x64 运行时，并通过 Rosetta 2 运行。</li>
+            <li>模组页链接安装会针对资源包、整合包等非模组类型给出对应入口提示。</li>
+          </ul>
+        </div>
+
+        <div class="download-footnote">
+          <span>安装包不包含游戏本体；你需要自己合法拥有的 Minecraft: Java Edition 账号。下载即表示你已阅读内测说明。</span>
+          <a href="downloads/SHA256SUMS.txt">全部校验值（SHA256SUMS.txt）</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="help" aria-labelledby="install-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">安装与帮助</span>
+          <h2 id="install-title">下载之后，几步就能开始。</h2>
+          <p>安装包很小，但第一次启动会按需下载 Java 运行时和游戏文件；请保持网络连接。</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="steps-card">
+            <h3>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="2"/><path d="M2.5 18.5h19"/></svg>
+              macOS 安装
+            </h3>
+            <ol class="steps-list">
+              <li>下载 <code>.dmg</code> 并打开。</li>
+              <li>把「星河启动器」拖到 Applications 文件夹。</li>
+              <li>如果系统提示无法验证开发者，在 Finder 中右键点击应用并选择「打开」。</li>
+              <li>首次打开后按界面提示安装游戏、登录或切换到离线模式。</li>
+            </ol>
+            <p class="steps-note">当前安装包仅支持 Apple Silicon（M1/M2/M3/M4）Mac，要求 macOS 13 及以上。macOS 版本为 ad-hoc 签名，未经 Apple 公证。</p>
+          </article>
+
+          <article class="steps-card">
+            <h3>
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.4 10.4 4.3v7.1H3V5.4Zm8.6-1.3L21 2.5v8.9h-9.4V4.1ZM3 12.6h7.4v7.1L3 18.6v-6Zm8.6 0H21v8.9l-9.4-1.6v-7.3Z"/></svg>
+              Windows 安装
+            </h3>
+            <ol class="steps-list">
+              <li>下载 <code>.exe</code> 并运行。</li>
+              <li>按向导选择安装目录，完成安装。</li>
+              <li>如果出现 SmartScreen 提示，点击「更多信息」→「仍要运行」。</li>
+              <li>首次打开后按界面提示安装游戏、登录或切换到离线模式。</li>
+            </ol>
+            <p class="steps-note">Windows 安装包为 x64 NSIS 安装包，未进行代码签名；Windows 10 / 11 64 位可安装。首次运行可能触发 SmartScreen 提示。</p>
+          </article>
+        </div>
+
+        <div class="faq-grid" id="faq">
+          <div class="faq-intro">
+            <span class="kicker">常见问题</span>
+            <h2>下载前，<br>你可能想知道。</h2>
+            <p>如果你的问题不在下面，可以先看安装包内置的“设置”和“帮助”说明，或者在启动器里检查 Java / 账号服务状态。</p>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>这是 Mojang / Microsoft 的官方启动器吗？</summary>
+              <div class="faq-body">
+                <p>不是。星河启动器是非官方的第三方 Minecraft: Java Edition 启动器，不是 Mojang / Microsoft 官方产品，也未获得其认可或赞助。它不包含游戏本体，也不提供正版授权或共享账号；请使用你自己合法拥有的账号和游戏文件。</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>为什么还显示“正在内测”？联机和云存档能用吗？</summary>
+              <div class="faq-body">
+                <p>当前版本没有上架应用商店，也没有搭建公共账号服务器，所以这个页面是内测版安装包的分发入口。联机、好友、一键开服和云存档都依赖同一台账号服务：可以先用本机模式测试，或自行部署远程账号服务，让所有参与者连接同一个地址。</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Windows 提示“未知发布者”或 SmartScreen 怎么办？</summary>
+              <div class="faq-body">
+                <p>当前 Windows 安装包未签名，所以系统可能显示未知发布者。点击提示中的「更多信息」→「仍要运行」，或先在系统设置中允许运行。请确认安装包来自你信任的来源。</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>macOS 提示无法验证开发者，或无法打开怎么办？</summary>
+              <div class="faq-body">
+                <p>当前 macOS 版本是 ad-hoc 签名、未经 Apple 公证的本地构建。首次打开时，可以在 Finder 中右键点击「星河启动器」选择「打开」；如果仍然被拦截，请到「系统设置 → 隐私与安全性」中允许打开。不要把“未公证”误认为文件损坏。</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>Mac 版支持 Intel 芯片吗？</summary>
+              <div class="faq-body">
+                <p>当前提供的 macOS 安装包仅支持 Apple Silicon（M1/M2/M3/M4），要求 macOS 13 及以上。Intel Mac 的 x64 构建不在本次安装包内。</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>1.1、1.3 等旧版本颜色发反是怎么回事？</summary>
+              <div class="faq-body">
+                <p>这是 Apple Silicon 上旧版 Minecraft 的已知兼容问题，不是启动器加了颜色滤镜。旧版本通过 Java AWT 窗口显示，在 Apple Silicon 上可能出现红、蓝通道互换；现代版本不受影响。进入游戏后切到全屏（F11 或 Fn+F11）在部分机器上可以暂时规避。启动器目前还没有内置 deAWT 兼容处理，后续会继续适配。</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>为什么首次启动要下载 Java 和游戏文件？</summary>
+              <div class="faq-body">
+                <p>安装包本身只包含启动器和网页界面资源，不包含 Minecraft 游戏本体或 Java 运行时。启动游戏时，启动器会从 Mojang 官方地址获取对应版本所需的 Java 和文件；旧版本需要 Java 8 x64，在 Apple Silicon 上会通过 Rosetta 2 运行，首次下载可能需要几分钟。</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="回到顶部">
+            <img src="assets/logo.png" alt="" width="38" height="38">
+            <span class="brand-copy">
+              <strong>星河启动器</strong>
+              <small>XINGHE LAUNCHER</small>
+            </span>
+          </a>
+          <p>一个为 Minecraft: Java Edition 打造的桌面启动器。当前正在内测，功能与安装包会持续更新。</p>
+        </div>
+        <nav class="footer-nav" aria-label="页脚导航">
+          <a href="#features">功能</a>
+          <a href="#screens">界面</a>
+          <a href="#download">下载</a>
+          <a href="#help">帮助</a>
+          <a href="downloads/SHA256SUMS.txt">校验值</a>
+          <a href="#top">回到顶部</a>
+        </nav>
+      </div>
+      <div class="footer-legal">
+        <p>星河启动器不是 Mojang / Microsoft 官方产品，也未获其认可或赞助。Minecraft、Mojang、Microsoft、Modrinth、Fabric 等名称和商标归各自权利人所有。请使用自己合法拥有的账号与内容。</p>
+        <p>© 2026 星河启动器 · v1.6.0 · 正在内测</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
