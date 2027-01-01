@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#050814">
-  <meta name="version" content="1.6.0">
+  <meta name="version" content="1.6.1">
   <title>星河启动器 · Minecraft Java 版启动器（正在内测）</title>
-  <meta name="description" content="星河启动器是一款为 Minecraft: Java Edition 打造的桌面启动器，支持多版本、Fabric、Modrinth 模组与资源包、整合包、正版与离线身份、联机与云存档。当前正在内测，提供 Windows 与 macOS 安装包。">
+  <meta name="description" content="星河启动器是一款为 Minecraft: Java Edition 打造的桌面启动器，支持多版本、多个 .minecraft 游戏目录、Fabric、Modrinth 模组与资源包、整合包、正版与离线身份、联机与云存档。当前正在内测，提供 Windows 与 macOS 安装包。">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/logo.png">
   <link rel="stylesheet" href="assets/styles.css">
@@ -39,26 +39,28 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <span class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span> 正在内测 · v1.6.0</span>
+          <span class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span> 正在内测 · v1.6.1</span>
           <h1 id="hero-title">把整个 Minecraft，<br>收进一颗<span class="gradient-text">星</span>。</h1>
-          <p class="hero-sub">星河启动器是一款为 Minecraft: Java Edition 打造的桌面启动器。多版本、Fabric、Modrinth 模组与资源包、整合包、正版与离线身份、联机与云存档，都收在同一个轻盈的玻璃窗口里。</p>
+          <p class="hero-sub">星河启动器是一款为 Minecraft: Java Edition 打造的桌面启动器。多版本、多个 .minecraft 游戏目录、Fabric、Modrinth 模组与资源包、整合包、正版与离线身份、联机与云存档，都收在同一个轻盈的玻璃窗口里。</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="https://cdn.gh-proxy.com/https://github.com/19539906722-cpu/xinghe-launcher/releases/download/v1.6.0/XingheLauncher-1.6.0-Windows-x64-Setup.exe" download="星河启动器-1.6.0-Windows-x64-Setup.exe">
+            <a class="btn btn-primary" href="https://cdn.gh-proxy.com/https://github.com/19539906722-cpu/xinghe-launcher/releases/download/v1.6.1/XingheLauncher-1.6.1-Windows-x64-Setup.exe" download="星河启动器-1.6.1-Windows-x64-Setup.exe">
               <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.4 10.4 4.3v7.1H3V5.4Zm8.6-1.3L21 2.5v8.9h-9.4V4.1ZM3 12.6h7.4v7.1L3 18.6v-6Zm8.6 0H21v8.9l-9.4-1.6v-7.3Z"/></svg>
               Windows 安装包 <span class="btn-meta">x64</span>
             </a>
-            <a class="btn btn-mac" href="https://cdn.gh-proxy.com/https://github.com/19539906722-cpu/xinghe-launcher/releases/download/v1.6.0/XingheLauncher-1.6.0-macOS-arm64.dmg" download="星河启动器-1.6.0-macOS-arm64.dmg">
+            <a class="btn btn-mac" href="https://cdn.gh-proxy.com/https://github.com/19539906722-cpu/xinghe-launcher/releases/download/v1.6.1/XingheLauncher-1.6.1-macOS-arm64.dmg" download="星河启动器-1.6.1-macOS-arm64.dmg">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="2"/><path d="M2.5 18.5h19"/></svg>
               macOS 安装包 <span class="btn-meta">Apple Silicon</span>
             </a>
           </div>
-          <p class="hero-note">v1.6.0 · Windows 10/11 x64 · macOS 13+（Apple Silicon） · 公网下载走 CDN 加速 · 浏览器拦截 .exe？试试 <a class="download-link" href="https://cdn.gh-proxy.com/https://github.com/19539906722-cpu/xinghe-launcher/releases/download/v1.6.0/XingheLauncher-1.6.0-Windows-x64-Setup.zip" download="星河启动器-1.6.0-Windows-x64-Setup.zip">Windows ZIP 备用包</a></p>
+          <p class="hero-note">v1.6.1 · Windows 10/11 x64 · macOS 13+（Apple Silicon） · 公网下载走 CDN 加速 · 浏览器拦截 .exe？试试 <a class="download-link" href="https://cdn.gh-proxy.com/https://github.com/19539906722-cpu/xinghe-launcher/releases/download/v1.6.1/XingheLauncher-1.6.1-Windows-x64-Setup.zip" download="星河启动器-1.6.1-Windows-x64-Setup.zip">Windows ZIP 备用包</a></p>
           <ul class="hero-chips" aria-label="主要特性">
             <li>Microsoft 正版登录</li>
             <li>离线模式</li>
             <li>Fabric</li>
             <li>Modrinth</li>
             <li>云存档与联机</li>
+            <li>多个游戏目录</li>
+            <li>窗口边框可选</li>
           </ul>
           <p class="platform-hint" id="platform-hint" hidden></p>
         </div>
@@ -159,7 +161,7 @@
           </article>
         </div>
 
-        <p class="feature-extra">另外还有：8 套背景主题、可展开导航、自动 Java 运行时、崩溃日志分析、皮肤库与多账号切换。</p>
+        <p class="feature-extra">另外还有：8 套背景主题、启动器/系统窗口边框可选、多个 .minecraft 目录管理、可展开导航、自动 Java 运行时、崩溃日志分析、皮肤库与多账号切换。</p>
       </div>
     </section>
 
@@ -194,8 +196,8 @@
             <figcaption><strong>云存档</strong><span>按账号隔离的存档同步</span></figcaption>
           </figure>
           <figure class="gallery-item half">
-            <img src="assets/screens/settings.png" width="1280" height="840" loading="lazy" alt="设置页面，背景主题、强调色、游戏目录与 Microsoft 登录">
-            <figcaption><strong>外观与设置</strong><span>8 套主题与强调色</span></figcaption>
+            <img src="assets/screens/settings.png" width="1280" height="840" loading="lazy" alt="设置页面，窗口边框与多个 .minecraft 游戏目录">
+            <figcaption><strong>外观与设置</strong><span>窗口边框与多个 .minecraft 目录</span></figcaption>
           </figure>
         </div>
       </div>
@@ -207,9 +209,9 @@
           <div class="section-head">
             <span class="kicker">下载</span>
             <h2 id="download-title">下载星河启动器</h2>
-            <p>选择你的系统，下载后按提示安装。公网下载默认走第三方 CDN 镜像加速；如果镜像无法使用，请改用 <a class="download-link" href="https://github.com/19539906722-cpu/xinghe-launcher/releases/tag/v1.6.0">GitHub Releases 原链</a>。当前版本为 v1.6.0，正在内测。</p>
+            <p>选择你的系统，下载后按提示安装。公网下载默认走第三方 CDN 镜像加速；如果镜像无法使用，请改用 <a class="download-link" href="https://github.com/19539906722-cpu/xinghe-launcher/releases/tag/v1.6.1">GitHub Releases 原链</a>。当前版本为 v1.6.1，正在内测。</p>
           </div>
-          <span class="version-pill"><i aria-hidden="true"></i> v1.6.0 · 正在内测</span>
+          <span class="version-pill"><i aria-hidden="true"></i> v1.6.1 · 正在内测</span>
         </div>
 
         <div class="download-grid">
@@ -226,21 +228,21 @@
             </div>
             <p class="download-copy">NSIS 安装包，支持自选安装目录、桌面快捷方式和开始菜单快捷方式。</p>
             <div class="download-action">
-              <a class="btn btn-primary" href="https://cdn.gh-proxy.com/https://github.com/19539906722-cpu/xinghe-launcher/releases/download/v1.6.0/XingheLauncher-1.6.0-Windows-x64-Setup.exe" download="星河启动器-1.6.0-Windows-x64-Setup.exe">
+              <a class="btn btn-primary" href="https://cdn.gh-proxy.com/https://github.com/19539906722-cpu/xinghe-launcher/releases/download/v1.6.1/XingheLauncher-1.6.1-Windows-x64-Setup.exe" download="星河启动器-1.6.1-Windows-x64-Setup.exe">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 21h16"/></svg>
                 下载 Windows 安装包
               </a>
-              <small>安装包未签名，首次运行可能触发 SmartScreen 警告。若浏览器拦截 .exe 下载，可尝试 <a class="download-link" href="https://cdn.gh-proxy.com/https://github.com/19539906722-cpu/xinghe-launcher/releases/download/v1.6.0/XingheLauncher-1.6.0-Windows-x64-Setup.zip" download="星河启动器-1.6.0-Windows-x64-Setup.zip">Windows ZIP 备用包</a>。</small>
+              <small>安装包未签名，首次运行可能触发 SmartScreen 警告。若浏览器拦截 .exe 下载，可尝试 <a class="download-link" href="https://cdn.gh-proxy.com/https://github.com/19539906722-cpu/xinghe-launcher/releases/download/v1.6.1/XingheLauncher-1.6.1-Windows-x64-Setup.zip" download="星河启动器-1.6.1-Windows-x64-Setup.zip">Windows ZIP 备用包</a>。</small>
             </div>
             <dl class="download-specs">
-              <div><dt>文件</dt><dd>XingheLauncher-1.6.0-Windows-x64-Setup.exe</dd></div>
+              <div><dt>文件</dt><dd>XingheLauncher-1.6.1-Windows-x64-Setup.exe</dd></div>
               <div><dt>大小</dt><dd id="windows-size">约 120 MB</dd></div>
-              <div><dt>版本</dt><dd>1.6.0 · 内测</dd></div>
+              <div><dt>版本</dt><dd>1.6.1 · 内测</dd></div>
             </dl>
             <details class="hash-details">
               <summary>查看 SHA-256</summary>
               <div class="hash-line">
-                <code id="windows-hash">f149f71b07c2b11b45c1feafa16563b8dbd48c8910bce436f601116001f26831</code>
+                <code id="windows-hash">dee82d2b348698f75131fcf9332dfc23470c94a526132550c4e43ed92ccba927</code>
                 <button type="button" class="copy-btn" data-copy-target="windows-hash">复制</button>
               </div>
             </details>
@@ -259,21 +261,21 @@
             </div>
             <p class="download-copy">DMG 安装镜像，打开后把「星河启动器」拖到 Applications 即可。</p>
             <div class="download-action">
-              <a class="btn btn-mac" href="https://cdn.gh-proxy.com/https://github.com/19539906722-cpu/xinghe-launcher/releases/download/v1.6.0/XingheLauncher-1.6.0-macOS-arm64.dmg" download="星河启动器-1.6.0-macOS-arm64.dmg">
+              <a class="btn btn-mac" href="https://cdn.gh-proxy.com/https://github.com/19539906722-cpu/xinghe-launcher/releases/download/v1.6.1/XingheLauncher-1.6.1-macOS-arm64.dmg" download="星河启动器-1.6.1-macOS-arm64.dmg">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 21h16"/></svg>
                 下载 macOS 安装包
               </a>
-              <small>ad-hoc 签名、未公证，首次打开可能需要右键 → 打开。也可以使用 <a class="download-link" href="https://cdn.gh-proxy.com/https://github.com/19539906722-cpu/xinghe-launcher/releases/download/v1.6.0/XingheLauncher-1.6.0-macOS-arm64.zip" download="星河启动器-1.6.0-macOS-arm64.zip">ZIP 备用包</a>。</small>
+              <small>ad-hoc 签名、未公证，首次打开可能需要右键 → 打开。也可以使用 <a class="download-link" href="https://cdn.gh-proxy.com/https://github.com/19539906722-cpu/xinghe-launcher/releases/download/v1.6.1/XingheLauncher-1.6.1-macOS-arm64.zip" download="星河启动器-1.6.1-macOS-arm64.zip">ZIP 备用包</a>。</small>
             </div>
             <dl class="download-specs">
-              <div><dt>文件</dt><dd>XingheLauncher-1.6.0-macOS-arm64.dmg</dd></div>
-              <div><dt>大小</dt><dd id="mac-size">约 123 MB</dd></div>
-              <div><dt>版本</dt><dd>1.6.0 · 内测 · arm64</dd></div>
+              <div><dt>文件</dt><dd>XingheLauncher-1.6.1-macOS-arm64.dmg</dd></div>
+              <div><dt>大小</dt><dd id="mac-size">约 122 MB</dd></div>
+              <div><dt>版本</dt><dd>1.6.1 · 内测 · arm64</dd></div>
             </dl>
             <details class="hash-details">
               <summary>查看 SHA-256</summary>
               <div class="hash-line">
-                <code id="mac-hash">fc4bdd4f3a45fd7c12955ffd0be935158885d3d19390df00522c4de76030b190</code>
+                <code id="mac-hash">fab45353bdebd394e39023433132b1e63a7c7ed4c6d1069322822dc650553aa3</code>
                 <button type="button" class="copy-btn" data-copy-target="mac-hash">复制</button>
               </div>
             </details>
@@ -281,11 +283,11 @@
         </div>
 
         <div class="release-notes">
-          <strong>v1.6.0 更新</strong>
+          <strong>v1.6.1 更新</strong>
           <ul>
-            <li>新增资源包页面：本地 .zip 导入、Modrinth 资源包链接安装与列表管理。</li>
-            <li>Apple Silicon 上旧版本缺少 Java 8 时自动回退到官方 x64 运行时，并通过 Rosetta 2 运行。</li>
-            <li>模组页链接安装会针对资源包、整合包等非模组类型给出对应入口提示。</li>
+            <li>设置 → 外观新增「窗口边框」：Windows 默认改为启动器样式，隐藏系统标题栏；也可以切回系统标题栏，重新打开启动器后生效。</li>
+            <li>设置 → 游戏目录支持保存多个 .minecraft 文件夹，可添加、切换、打开和从列表中移除，并分别记住每个目录上次选中的版本。</li>
+            <li>切换目录会自动刷新模组、资源包与存档缓存；游戏或联机服务器运行时禁止切换；移除目录不会删除磁盘文件。</li>
           </ul>
         </div>
 
@@ -363,13 +365,13 @@
             <details class="faq-item">
               <summary>下载 Windows 安装包时提示“无法下载，请联系你的组织”怎么办？</summary>
               <div class="faq-body">
-                <p>这是 Windows 上 Edge / Chrome 的设备或浏览器策略拦截了未签名的 <code>.exe</code>，不是网站链接失效。可以尝试下载 <a class="download-link" href="https://cdn.gh-proxy.com/https://github.com/19539906722-cpu/xinghe-launcher/releases/download/v1.6.0/XingheLauncher-1.6.0-Windows-x64-Setup.zip" download="星河启动器-1.6.0-Windows-x64-Setup.zip">Windows ZIP 备用包</a>，解压后再运行安装程序。如果这台电脑由学校或公司管理，ZIP 也可能被同一策略阻止，需要请管理员放行或改用未受管理的个人电脑；不要在受管设备上绕过单位规定。</p>
+                <p>这是 Windows 上 Edge / Chrome 的设备或浏览器策略拦截了未签名的 <code>.exe</code>，不是网站链接失效。可以尝试下载 <a class="download-link" href="https://cdn.gh-proxy.com/https://github.com/19539906722-cpu/xinghe-launcher/releases/download/v1.6.1/XingheLauncher-1.6.1-Windows-x64-Setup.zip" download="星河启动器-1.6.1-Windows-x64-Setup.zip">Windows ZIP 备用包</a>，解压后再运行安装程序。如果这台电脑由学校或公司管理，ZIP 也可能被同一策略阻止，需要请管理员放行或改用未受管理的个人电脑；不要在受管设备上绕过单位规定。</p>
               </div>
             </details>
             <details class="faq-item">
               <summary>下载速度慢，或镜像链接打不开怎么办？</summary>
               <div class="faq-body">
-                <p>公网版本默认通过第三方 <code>gh-proxy</code> CDN 镜像加速下载，文件内容与 GitHub Releases 一致；下载后可以用本页的 SHA-256 核对。如果镜像速度慢、打不开或中途断开，可以先在浏览器下载列表中重试，或改用 <a class="download-link" href="https://github.com/19539906722-cpu/xinghe-launcher/releases/tag/v1.6.0">GitHub Releases 原链</a>。GitHub 直连速度会随国家和地区网络波动。</p>
+                <p>公网版本默认通过第三方 <code>gh-proxy</code> CDN 镜像加速下载，文件内容与 GitHub Releases 一致；下载后可以用本页的 SHA-256 核对。如果镜像速度慢、打不开或中途断开，可以先在浏览器下载列表中重试，或改用 <a class="download-link" href="https://github.com/19539906722-cpu/xinghe-launcher/releases/tag/v1.6.1">GitHub Releases 原链</a>。GitHub 直连速度会随国家和地区网络波动。</p>
               </div>
             </details>
             <details class="faq-item">
@@ -388,6 +390,12 @@
               <summary>1.1、1.3 等旧版本颜色发反是怎么回事？</summary>
               <div class="faq-body">
                 <p>这是 Apple Silicon 上旧版 Minecraft 的已知兼容问题，不是启动器加了颜色滤镜。旧版本通过 Java AWT 窗口显示，在 Apple Silicon 上可能出现红、蓝通道互换；现代版本不受影响。进入游戏后切到全屏（F11 或 Fn+F11）在部分机器上可以暂时规避。启动器目前还没有内置 deAWT 兼容处理，后续会继续适配。</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>怎么切换多个 .minecraft 文件夹或窗口边框？</summary>
+              <div class="faq-body">
+                <p>打开「设置」：在「游戏目录」中可以添加、切换、打开和从列表中移除多个 <code>.minecraft</code> 文件夹，每个目录会分别记住上次选中的版本；在「外观 → 窗口边框」中可以在启动器样式和系统标题栏之间切换，重新打开启动器后生效。切换目录前请退出正在运行的游戏和联机服务器；从列表移除目录不会删除磁盘文件。</p>
               </div>
             </details>
             <details class="faq-item">
@@ -426,7 +434,7 @@
       </div>
       <div class="footer-legal">
         <p>星河启动器不是 Mojang / Microsoft 官方产品，也未获其认可或赞助。Minecraft、Mojang、Microsoft、Modrinth、Fabric 等名称和商标归各自权利人所有。请使用自己合法拥有的账号与内容。</p>
-        <p>© 2026 星河启动器 · v1.6.0 · 正在内测</p>
+        <p>© 2026 星河启动器 · v1.6.1 · 正在内测</p>
       </div>
     </div>
   </footer>
