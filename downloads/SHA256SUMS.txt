@@ -1,4 +1,4 @@
-dee82d2b348698f75131fcf9332dfc23470c94a526132550c4e43ed92ccba927  XingheLauncher-1.6.1-Windows-x64-Setup.exe
-65ba92281cce94df8dbc879b3fef7b09ce1859c72f780c48127da3eccc82da91  XingheLauncher-1.6.1-Windows-x64-Setup.zip
-fab45353bdebd394e39023433132b1e63a7c7ed4c6d1069322822dc650553aa3  XingheLauncher-1.6.1-macOS-arm64.dmg
-7b8af885e2d02c515731a677eb35d9c52541c7b8d3db7c4c047a49b9b71c6a62  XingheLauncher-1.6.1-macOS-arm64.zip
+852eb1ec2578fa708c974cd0d935386d90e95869f70606e74c6a4bb4b47ad5ef  XingheLauncher-1.7.0-Windows-x64-Setup.exe
+5b4c973879c9e73029d6f422283f8f5d20f86b4404545483ef00179a0fb32ba5  XingheLauncher-1.7.0-Windows-x64-Setup.zip
+f93a81131576622e10a4f57ee27050a42a330545513a96aeaf1232498a79af63  XingheLauncher-1.7.0-macOS-arm64.dmg
+7d5061d01c48f424890dc0802540244b4e8dddcfde09b57d43493982f2e383fd  XingheLauncher-1.7.0-macOS-arm64.zip
